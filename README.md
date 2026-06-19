@@ -1,0 +1,2 @@
+# comparing_drug_success_and_data_for_model
+This plots, compares and prepares drug success data for a model with data like drug_name,tissue_ratio,cell_ratio,cell_in_tissue_ratio,single_gene_target,has_mendelian_evidence,has_cancer_biomarker_evidence,has_cancer_driver_evidence ,Marketed
